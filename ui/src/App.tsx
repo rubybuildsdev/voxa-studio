@@ -775,7 +775,7 @@ export default function App() {
               data-nudge={nudge ? "true" : "false"}
               onSubmit={handleSubmit}
               onPointerMove={sheen}
-              aria-label="Voice Studio Composer"
+              aria-label="Voxa Studio Composer"
             >
               <span className="mpt-sheen" aria-hidden="true" />
 
