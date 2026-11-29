@@ -1,4 +1,4 @@
-name: CI — Backend & Mosaic Voice Studio UI
+name: CI — Backend & Voxa Voice Studio UI
 
 on:
   push:
