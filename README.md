@@ -1,6 +1,6 @@
-# Mosaic Voice Studio — AI Faceless Video Production Engine (v3.0 Refactored)
+# Voxa Studio — AI Faceless Video Production Engine (v3.0 Refactored)
 
-Arsitektur hasil audit & refactor penuh dari `rubybuildsdev/voice-generator` dengan backend FastAPI modular, perbaikan seluruh celah keamanan/konkurensi/logika, dan antarmuka **Mosaic Voice Studio** yang menyamakan estetika `MosaicPromptTemplate` (3-scene WebGL re-tiling sky, tipografi pixel SVG interaktif, liquid-glass morphing composer, dan 3D tilt spotlight cards).
+Arsitektur hasil audit & refactor penuh dari `rubybuildsdev/voxa-studio` dengan backend FastAPI modular, perbaikan seluruh celah keamanan/konkurensi/logika, dan antarmuka **Voxa Studio** yang menyamakan estetika `MosaicPromptTemplate` (3-scene WebGL re-tiling sky, tipografi pixel SVG interaktif, liquid-glass morphing composer, dan 3D tilt spotlight cards).
 
 ## Ringkasan Perbaikan Utama
 
