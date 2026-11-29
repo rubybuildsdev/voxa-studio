@@ -1,4 +1,4 @@
-"""Entrypoint aplikasi FastAPI untuk Mosaic Voice Studio (v3.0.0)."""
+"""Entrypoint aplikasi FastAPI untuk Voxa Studio (v3.0.0)."""
 
 from __future__ import annotations
 
@@ -23,12 +23,12 @@ logger = logging.getLogger(__name__)
 @asynccontextmanager
 async def lifespan(_: FastAPI):
     ensure_directories()
-    logger.info("Mosaic Voice Studio API v3.0.0 siap (CORS: %s)", CORS_ORIGINS)
+    logger.info("Voxa Studio API v3.0.0 siap (CORS: %s)", CORS_ORIGINS)
     yield
 
 
 app = FastAPI(
-    title="Mosaic Voice Studio — AI Faceless Video Production API",
+    title="Voxa Studio — AI Faceless Video Production API",
     version="3.0.0",
     lifespan=lifespan,
 )
