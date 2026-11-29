@@ -9,7 +9,7 @@ description: "Master skill modular untuk produksi video edukasi faceless. Menang
 Sistem ini menggunakan arsitektur folder 4-tahap yang terisolasi rapi dan efisien:
 
 ```
-voice-generator/
+voxa-studio/
 ├── content/
 │   ├── titles/               # [Tahap 1] Bank riset topik & ide judul teruji (.md)
 │   └── scripts/              # [Tahap 2] Naskah narasi H-A-M-P siap rekam (.txt / .md)
