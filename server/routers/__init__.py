@@ -1,1 +1,1 @@
-"""Router FastAPI untuk seluruh endpoint Mosaic Voice Studio."""
+"""Router FastAPI untuk seluruh endpoint Voxa Studio."""
