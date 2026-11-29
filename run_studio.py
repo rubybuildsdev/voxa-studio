@@ -92,7 +92,7 @@ def main() -> int:
             **popen_kwargs,
         )
 
-        print(f"[STUDIO] Menyalakan Mosaic Voice Studio UI di http://localhost:{UI_PORT} ...")
+        print(f"[STUDIO] Menyalakan Voxa Studio UI di http://localhost:{UI_PORT} ...")
         frontend_proc = subprocess.Popen(
             [npm_cmd, "run", "dev", "--", "--port", str(UI_PORT)],
             cwd=str(UI_DIR),
