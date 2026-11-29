@@ -1,4 +1,4 @@
-"""Skema Pydantic v2 untuk kontrak API Mosaic Voice Studio."""
+"""Skema Pydantic v2 untuk kontrak API Voxa Studio."""
 
 from __future__ import annotations
 
