@@ -320,7 +320,7 @@ export function StudioHubModal({
 
               <div className="mvs-setting-card">
                 <div>
-                  <strong>Default Voice Studio</strong>
+                  <strong>Default Voxa Studio</strong>
                   <p>Suara awal yang otomatis terpilih saat studio dibuka.</p>
                 </div>
                 <div className="mpt-model-wrap">
