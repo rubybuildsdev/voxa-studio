@@ -1,4 +1,4 @@
-name: CI — Backend & Voxa Voice Studio UI
+name: CI — Backend & Voxa Studio UI
 
 on:
   push:
