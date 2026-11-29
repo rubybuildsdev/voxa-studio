@@ -1,4 +1,4 @@
-"""Konfigurasi terpusat dan validasi path aman untuk Mosaic Voice Studio."""
+"""Konfigurasi terpusat dan validasi path aman untuk Voxa Studio."""
 
 from __future__ import annotations
 
